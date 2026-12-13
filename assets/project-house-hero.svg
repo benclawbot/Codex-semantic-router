@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="414" viewBox="0 0 1200 414" role="img" aria-labelledby="title">
+<title id="title">Codex Semantic Router · @benclawbot</title>
+<defs><clipPath id="scene"><path d="M730 49H1200V414H730Z"/></clipPath></defs>
+<rect width="1200" height="414" fill="#111729"/>
+<path d="M0 0H1200V8H0Z" fill="#6679ff"/><path d="M68 68H1131 M68 388H1131" stroke="#a8c4ff" stroke-opacity=".45"/>
+<text x="70" y="50" fill="#a8c4ff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1.8">PROJECT HOUSE / AGENT INFRASTRUCTURE, MEMORY &amp; AUTOMATION</text>
+<text x="1131" y="50" text-anchor="end" fill="#f1f4ff" font-family="monospace" font-size="15">@BENCLAWBOT</text>
+<g clip-path="url(#scene)"><path d="M742 65H1150 M742 365H1150 M740 65V365 M1090 65V365" fill="none" stroke="#a8c4ff" opacity=".27"/><path d="M755 216H810Q843 216 847 104H1076" fill="none" stroke="#6679ff" stroke-width="4" opacity="0.65"/><circle cx="1094" cy="104" r="11" fill="#a8c4ff"/><path d="M755 216H810Q843 216 847 165H1076" fill="none" stroke="#a8c4ff" stroke-width="5" opacity="0.74"/><circle cx="1094" cy="165" r="11" fill="#a8c4ff"/><path d="M755 216H810Q843 216 847 226H1076" fill="none" stroke="#6679ff" stroke-width="6" opacity="0.8300000000000001"/><circle cx="1094" cy="226" r="11" fill="#a8c4ff"/><path d="M755 216H810Q843 216 847 287H1076" fill="none" stroke="#a8c4ff" stroke-width="7" opacity="0.92"/><circle cx="1094" cy="287" r="11" fill="#a8c4ff"/><rect x="746" y="201" width="29" height="29" transform="rotate(45 760 215)" fill="#a8c4ff"/></g>
+<text fill="#f1f4ff" font-family="DejaVu Sans, Helvetica, sans-serif" font-weight="bold" font-size="54" letter-spacing="-3"><tspan x="68" y="210">Codex Semantic Router</tspan></text>
+<text fill="#f1f4ff" fill-opacity=".92" font-family="DejaVu Sans, Helvetica, sans-serif" font-size="23" letter-spacing="-.25"><tspan x="70" y="323">Lightweight semantic pre-filter that reduces</tspan><tspan x="70" y="357">irrelevant context before Codex reads it.</tspan></text>
+</svg>
