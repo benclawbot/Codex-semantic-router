@@ -1,6 +1,6 @@
 # Codex Semantic Router
 
-![Codex Semantic Router · Project House](assets/project-house-hero.svg)
+![Codex Semantic Router · Project House](assets/project-house-hero.webp)
 
 
 A zero-NPM-dependency semantic pre-filter for Codex workflows. It reduces noisy context by classifying large candidate sets **before** they reach Codex, while retaining uncertain results and failing open when classification is unavailable.
